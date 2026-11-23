@@ -1,16 +1,26 @@
 # Hi there 👋, I'm Xavi!  <img width="30" height="30" alt="graphbut" src="https://github.com/user-attachments/assets/6aca5ee2-19bc-4c2a-9f5c-ac34fb868d80" />
 
 
-☆ *Data Scientist based in Valencia, Spain* ☆
+☆ *Final-year Data Science student at UPV, based in Valencia, Spain* ☆
 
 
 
-I mostly work on predictive modeling and data analysis ➯ Python, SQL, R, and Machine Learning with Scikit-learn and XGBoost.
+I work on predictive modeling, NLP and LLM-powered applications ➯ Python, SQL, R, and Machine Learning with Scikit-learn, XGBoost and PyTorch.
 
 
 I also use tools like Neo4j and Cassandra for complex datasets.
 
 🝝 I love messing with data, bringing actionable insights to diverse problems, and building creative projects. 🝝
+
+🔎 **Currently looking for an internship in data science / AI.**
+
+---
+
+### What I've been building <img width="26" height="26" alt="Cd" src="https://github.com/user-attachments/assets/9587d29f-e1aa-4b4f-a852-9e5ad0707f6e" />
+
+* 🚀 **[SHERPY](https://sherpy.lovable.app)**: AI assistant for financial advisors, built at CDTM Valencia Hacks 2026 (Sherpas challenge). It detects life, market and tax-rule events for each family and drafts personalised messages that the advisor approves before the family sees them. The LLM never does the math: every figure comes from tested Python functions.
+* 🛡️ **Disinformation detector**: fine-tuned Transformers (XLM-RoBERTa, BETO) plus a RAG pipeline with ChromaDB and Gemini, deployed as a Telegram bot.
+* 📊 **PISA data analysis** in R and a **mental health dashboard** in Streamlit.
 
 ---
 
@@ -19,13 +29,15 @@ I also use tools like Neo4j and Cassandra for complex datasets.
 
 
 * Python, SQL, R
-* Machine Learning & NLP (Scikit-learn, XGBoost, Transformers, NLTK)
+* Machine Learning & NLP (Scikit-learn, XGBoost, PyTorch, Transformers, NLTK)
+* LLMs & RAG (agents with tool calling, Pydantic AI, ChromaDB)
+* Backend & Deployment (FastAPI, REST APIs, Streamlit, Docker, Git)
 * Databases & Big Data (Neo4j, Cassandra)
 * Data Viz, BI & Semantic Web (Power BI, Shiny, Protégé)
 
 ---
 
-### A Bit About Me <img width="26" height="26" alt="Cd" src="https://github.com/user-attachments/assets/9587d29f-e1aa-4b4f-a852-9e5ad0707f6e" />
+### A Bit About Me
 
 * 🧠 Continuous learner, always looking for the next challenge
 * 💡 I like building things that are creative, unique, and solve real problems
