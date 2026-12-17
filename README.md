@@ -8,8 +8,6 @@
 I work on predictive modeling, NLP and LLM-powered applications ➯ Python, SQL, R, and Machine Learning with Scikit-learn, XGBoost and PyTorch.
 
 
-I also use tools like Neo4j and Cassandra for complex datasets.
-
 🝝 I love messing with data, bringing actionable insights to diverse problems, and building creative projects. 🝝
 
 🔎 **Currently looking for an internship in data science / AI.**
