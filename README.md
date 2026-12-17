@@ -19,8 +19,9 @@ I also use tools like Neo4j and Cassandra for complex datasets.
 ### What I've been building <img width="26" height="26" alt="Cd" src="https://github.com/user-attachments/assets/9587d29f-e1aa-4b4f-a852-9e5ad0707f6e" />
 
 - 🚀 **[SHERPY](https://sherpy.lovable.app)**: AI assistant for financial advisors, built at CDTM Valencia Hacks 2026 (Sherpas challenge). It detects life, market and tax-rule events for each family and drafts personalised messages that the advisor approves before the family sees them. The LLM never does the math: every figure comes from tested Python functions.
-- 🤖 **Personal AI Agent (Telegram)**: Multimodal assistant built with FastAPI and deployed on Render, featuring multi-provider failover (Google Gemini → Groq & Whisper), persistent memory in Upstash Redis, API health monitoring, and automated daily briefings. Integrates OAuth 2.0 and REST APIs (Google Calendar, Spotify, stats.fm, Open-Meteo) via strict function-calling schemas so schedules, 5-day forecasts, and exact stream counts come directly from live data.
-- 🛡️ **Disinformation detector**: fine-tuned Transformers (XLM-RoBERTa, BETO) plus a RAG pipeline with ChromaDB and Gemini, deployed as a Telegram bot.
+- 🤖 **[Personal AI Agent (Telegram)](https://github.com/xavier-ventura/Telegram-Agent)**: Multimodal assistant built with FastAPI and deployed on Render, featuring multi-provider failover (Google Gemini → Groq & Whisper), persistent memory in Upstash Redis, API health monitoring, and automated daily briefings. Integrates OAuth 2.0 and REST APIs (Google Calendar, Spotify, stats.fm, Open-Meteo) via strict function-calling schemas so schedules, 5-day forecasts, and exact stream counts come directly from live data.
+- 🛡️ **[Disinformation detector](https://github.com/xavier-ventura/DISINFORMATION_PROJECT)**: fine-tuned Transformers (XLM-RoBERTa, BETO) plus a RAG pipeline with ChromaDB and Gemini, deployed as a Telegram bot.
+- 🏥 **[Nurse Rostering Optimization](https://github.com/xavier-ventura/Nurse-Rostering)**: Combinatorial optimization project for 28-day hospital nurse scheduling (skills, demand, contracts, and preferences) comparing an exact OR-Tools MILP model (CBC, SCIP, HiGHS) against a feasible-space Simulated Annealing metaheuristic with windowed delta evaluation and statistical validation (Friedman, Wilcoxon, Holm).
 - 📊 **PISA data analysis** in R and a **mental health dashboard** in Streamlit.
 
 ---
@@ -30,6 +31,7 @@ I also use tools like Neo4j and Cassandra for complex datasets.
 
 
 - Python, SQL, R
+- Optimization & Metaheuristics (OR-Tools / MILP, Simulated Annealing, Local Search)
 - Machine Learning & NLP (Scikit-learn, XGBoost, PyTorch, Transformers, NLTK)
 - LLMs & RAG (multimodal agents, tool calling, Pydantic AI, Whisper, ChromaDB)
 - Backend & Deployment (FastAPI, REST APIs, OAuth 2.0, Streamlit, Docker, Git)
